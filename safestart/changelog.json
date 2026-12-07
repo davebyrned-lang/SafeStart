@@ -1,7 +1,52 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-07",
  "intro": "Parental control menus move constantly, so any guide site is either maintained or quietly wrong. This is the record of what we have changed and when, including the things we got wrong. It is published because a verification date you cannot check is just a claim.",
  "entries": [
+  {
+   "date": "2026-12-07",
+   "kind": "freshness-check",
+   "checked": 30,
+   "reverified": [
+    "tiktok",
+    "instagram",
+    "playstation",
+    "whatsapp",
+    "netflix",
+    "primevideo"
+   ],
+   "flagged": [
+    {
+     "guide": "snapchat",
+     "summary": [
+      "Snapchat's own FAQ states that contact settings for teens are already fixed to friends/phone contacts only and cannot be expanded, suggesting 'Contact Me' is no longer a parent/teen-adjustable toggle as the guide describes."
+     ]
+    },
+    {
+     "guide": "switch",
+     "summary": [
+      "The communication restriction setting appears to have been renamed from 'Communicating with Others' to 'In-Game Communication with Others'."
+     ]
+    },
+    {
+     "guide": "firetablet",
+     "summary": [
+      "The guide names the setting 'Content Maturity Filter & Languages' and claims Amazon renamed it away from 'Adjust Age Filter', but the official Parent Dashboard page (last updated Nov 2025) still refers to this control as 'Adjust Age Filter'."
+     ]
+    },
+    {
+     "guide": "hbomax",
+     "summary": [
+      "The Parent Code setup URL's domain differs from what the official page now lists."
+     ]
+    }
+   ],
+   "unreadable": [
+    "fortnite",
+    "twitch",
+    "disneyplus",
+    "applewatch"
+   ]
+  },
   {
    "date": "2026-11-20",
    "kind": "correction",
