@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "checked": 30,
+ "changed": [],
+ "unclear": [
+  "roblox",
+  "snapchat",
+  "discord",
+  "youtube",
+  "minecraft",
+  "iphone",
+  "ipad",
+  "android",
+  "samsung",
+  "mac",
+  "chromebook",
+  "xbox",
+  "firetablet",
+  "accounts",
+  "imessage",
+  "applewatch",
+  "spotify"
+ ],
+ "unreachable": [
+  "fortnite",
+  "twitch",
+  "disneyplus"
+ ],
+ "knownUnreadable": [
+  "fortnite",
+  "twitch",
+  "disneyplus"
+ ],
+ "newlyUnreadable": [],
+ "rotation": "whatsapp",
+ "decisions": 0,
+ "minutes": 3,
+ "needsHuman": 0
+}

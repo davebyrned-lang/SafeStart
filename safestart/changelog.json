@@ -1,7 +1,30 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-15",
  "intro": "Parental control menus move constantly, so any guide site is either maintained or quietly wrong. This is the record of what we have changed and when, including the things we got wrong. It is published because a verification date you cannot check is just a claim.",
  "entries": [
+  {
+   "date": "2026-12-15",
+   "kind": "freshness-check",
+   "checked": 30,
+   "reverified": [
+    "tiktok",
+    "instagram",
+    "windows",
+    "playstation",
+    "switch",
+    "whatsapp",
+    "netflix",
+    "primevideo",
+    "hbomax",
+    "aichat"
+   ],
+   "flagged": [],
+   "unreadable": [
+    "fortnite",
+    "twitch",
+    "disneyplus"
+   ]
+  },
   {
    "date": "2026-11-20",
    "kind": "correction",
