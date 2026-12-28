@@ -1,7 +1,45 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-28",
  "intro": "Parental control menus move constantly, so any guide site is either maintained or quietly wrong. This is the record of what we have changed and when, including the things we got wrong. It is published because a verification date you cannot check is just a claim.",
  "entries": [
+  {
+   "date": "2026-12-28",
+   "kind": "freshness-check",
+   "checked": 30,
+   "reverified": [
+    "instagram",
+    "snapchat",
+    "playstation",
+    "switch",
+    "whatsapp",
+    "netflix",
+    "primevideo",
+    "hbomax",
+    "aichat"
+   ],
+   "flagged": [
+    {
+     "guide": "windows",
+     "summary": [
+      "Microsoft's support site now lists a dedicated 'Set up AI controls' page under its Block apps and sites section, suggesting AI/Copilot blocking is now handled through its own dedicated control rather than only the dual app-block-plus-website-block workaround described in the guide."
+     ]
+    },
+    {
+     "guide": "firetablet",
+     "summary": [
+      "The current official Parent Dashboard page still calls this setting 'Adjust Age Filter', not 'Content Maturity Filter & Languages' as the guide states, so the claimed rename does not match what Amazon's own (recently updated) documentation says."
+     ]
+    }
+   ],
+   "unreadable": [
+    "fortnite",
+    "iphone",
+    "ipad",
+    "twitch",
+    "disneyplus",
+    "applewatch"
+   ]
+  },
   {
    "date": "2026-11-20",
    "kind": "correction",
